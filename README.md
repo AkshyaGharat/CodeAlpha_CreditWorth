@@ -12,10 +12,3 @@ pip install pandas openpyxl scikit-learn numpy
 python credit_scoring.py
 
 ---
-
-### Final Checklist Before Moving to Your Next Internship Task
-* Run `python credit_scoring.py` in VS Code to confirm the combined script runs end-to-end.
-* Create the GitHub repository named `CodeAlpha_CreditWorth` and upload `credit_scoring.py`, `README.md`, and `CreditWorthiness.xlsx` (plus any helper files you want to keep).
-* Remember your internship rule: complete **2 or 3 tasks** total from your list, post your project video/update on LinkedIn tagging `@CodeAlpha` with your GitHub repo link, and submit through the WhatsApp group submission form.
-
-Test `credit_scoring.py` and let me know if everything runs smoothly—or if you want to tackle **Task 2**, **Task 3**, or **Task 4** next!
